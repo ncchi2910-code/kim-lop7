@@ -1,0 +1,67 @@
+/* TUẦN 17 (28/12/2026–03/01/2027) — Ôn tập cuối kì I. Toán: đề luyện Đại số và Hình học. Văn: Bài 5 Nói và nghe, Củng cố mở rộng, Ôn tập học kì I (tr. 130). Anh: ôn Unit 1–6. KHTN: Bài 19 (tiếp), Bài 20 Chế tạo nam châm điện đơn giản, ôn tập. Sử – Địa: ôn tập. Thứ Sáu 01/01/2027 nghỉ Tết Dương lịch. */
+window.KIM_WEEKS = window.KIM_WEEKS || {};
+window.KIM_WEEKS[17] = {
+  tuan: 17,
+  ten: "Ôn tập cuối kì I",
+  icon: "📚",
+  monHoc: [
+    { mon: "Toán", icon: "➗", hoc: "Ôn tập cuối kì I theo đề cương của trường: Đại số chương I, II, V; Hình học chương III, IV. Hai lượt Toán trên trang tuần này là hai đề ngắn tổng hợp.", vap: "Làm tròn theo độ chính xác: độ chính xác 0,05 là làm tròn đến hàng phần mười; độ chính xác 0,005 là làm tròn đến hàng phần trăm. Tìm x có giá trị tuyệt đối thường có hai đáp số." },
+    { mon: "Ngữ văn", icon: "✍️", hoc: "Bài 5: Nói và nghe — trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại (tr. 124–125); Củng cố, mở rộng (tr. 126). Ôn tập học kì I (tr. 130): hệ thống văn bản, tiếng Việt, các kiểu bài viết của năm bài đã học.", vap: "Đề cuối kì thường có hai phần: đọc hiểu một văn bản ngoài sách cùng thể loại đã học, và viết bài văn (phân tích nhân vật hoặc biểu cảm). Cần thuộc đặc điểm thể loại và dàn ý từng kiểu bài, không học thuộc bài mẫu." },
+    { mon: "Tiếng Anh", icon: "🇬🇧", hoc: "Ôn tập cuối kì I Unit 1–6: thì hiện tại đơn, động từ chỉ sở thích + V-ing, câu đơn và câu ghép, thì quá khứ đơn, cấu trúc so sánh, lượng từ, giới từ chỉ thời gian và nơi chốn.", vap: "like / enjoy / love + V-ing. Quá khứ đơn có dấu hiệu last week, yesterday, ago; câu hỏi và phủ định dùng did + động từ nguyên mẫu. Câu ghép nối bằng and, but, or, so có dấu phẩy trước liên từ." },
+    { mon: "KHTN", icon: "🔬", hoc: "Bài 19 (tiếp): từ trường Trái Đất, la bàn. Bài 20 Chế tạo nam châm điện đơn giản (khoảng tr. 96–97). Ôn tập cuối kì I: Hoá (Bài 2–7), tốc độ (Bài 8–11), âm thanh (Bài 12–14), ánh sáng (Bài 15–17), từ (Bài 18–20).", vap: "Nam châm điện chỉ có từ tính khi có dòng điện; ngắt điện là hết. Khi dùng la bàn phải để xa nam châm và vật bằng sắt. Phần Hoá học từ đầu năm rất dễ quên: ôn lại cách lập công thức hoá học theo hoá trị." },
+    { mon: "Sử – Địa", icon: "🗺️", hoc: "Ôn tập cuối kì I theo đề cương; làm thử các câu hỏi tự luận ngắn: trình bày, giải thích, nhận xét.", vap: "Câu 'nhận xét' cần có ý kiến của mình kèm dẫn chứng, không chỉ chép lại nội dung sách. Câu về bản đồ, lược đồ cần đọc chú giải trước." },
+  ],
+  monKhac: "Thứ Sáu 01/01/2027 nghỉ Tết Dương lịch: lượt ôn KHTN của Thứ Sáu vẫn mở trên trang, Kim làm lúc nào trong kì nghỉ cũng được · Các môn GDCD, Tin học, Công nghệ kiểm tra cuối kì theo lịch của trường.",
+  ngay: [
+    { thu: 2, mon: "anh", ten: "Anh · Ôn Unit 1–6", cauHoi: [
+      { q: "My sister enjoys ______ model cars in her free time.", a: ["making", "make", "to making", "makes"], dung: 0, gt: "enjoy + V-ing.", cd: "V-ing sau động từ sở thích" },
+      { q: "Eat less fast food, ______ you will put on weight.", a: ["and", "or", "so", "but"], dung: 1, gt: "or = nếu không thì: ăn ít đồ ăn nhanh đi, nếu không sẽ tăng cân.", cd: "Câu ghép" },
+      { q: "Last summer we ______ books to children in a mountain village.", a: ["donate", "donated", "donates", "are donating"], dung: 1, gt: "Last summer là dấu hiệu quá khứ đơn: donated.", cd: "Quá khứ đơn" },
+      { q: "I think classical music is not as exciting ______ rock.", a: ["than", "as", "like", "from"], dung: 1, gt: "not as + tính từ + as.", cd: "So sánh like/as/different" },
+      { q: "Mum bought ______ of vegetables at the market this morning.", a: ["a lot", "much", "many", "very"], dung: 0, gt: "a lot of + danh từ = rất nhiều.", cd: "some / a lot of" },
+      { q: "The new school year usually starts ______ September.", a: ["on", "in", "at", "to"], dung: 1, gt: "in + tháng.", cd: "Giới từ thời gian" },
+      { q: "Picking up litter, planting trees and helping old people are ______ activities.", a: ["outdoor sports", "hobby", "school subject", "community"], dung: 3, gt: "community activities = các hoạt động vì cộng đồng (Unit 3).", cd: "Từ vựng Unit 3" },
+    ]},
+    { thu: 3, mon: "van", ten: "Văn · Ôn tập học kì I", cauHoi: [
+      { q: "Văn bản nào sau đây là thơ bốn chữ?", a: ["Mùa xuân nho nhỏ", "Gò Me", "Bầy chim chìa vôi", "Đồng dao mùa xuân"], dung: 3, gt: "Đồng dao mùa xuân (Nguyễn Khoa Điềm) viết theo thể thơ bốn chữ.", cd: "Thể loại" },
+      { q: "Văn bản nào sau đây là thơ năm chữ?", a: ["Gò Me", "Đồng dao mùa xuân", "Chuyện cơm hến", "Mùa xuân nho nhỏ"], dung: 3, gt: "Mùa xuân nho nhỏ (Thanh Hải) là thơ năm chữ; Gò Me là thơ tự do.", cd: "Thể loại" },
+      { q: "Văn bản nào sau đây thuộc thể loại tuỳ bút?", a: ["Đi lấy mật", "Người thầy đầu tiên", "Tháng Giêng, mơ về trăng non rét ngọt", "Hội lồng tồng"], dung: 2, gt: "Văn bản của Vũ Bằng là tuỳ bút; Hội lồng tồng là văn bản thông tin.", cd: "Thể loại" },
+      { q: "Câu 'Cụ đã đi xa mấy năm rồi.' dùng biện pháp tu từ nào khi nói về cái chết?", a: ["Nhân hoá", "Nói giảm nói tránh", "So sánh", "Điệp ngữ"], dung: 1, gt: "Dùng 'đi xa' thay cho 'chết' để giảm cảm giác đau buồn.", cd: "Biện pháp tu từ" },
+      { q: "Trong cụm từ 'ba cuốn sách', từ 'ba' là:", a: ["Số từ chỉ số lượng", "Phó từ", "Danh từ", "Số từ chỉ thứ tự"], dung: 0, gt: "Số từ chỉ số lượng đứng trước danh từ.", cd: "Số từ" },
+      { q: "Trong câu 'Kim đang làm bài.', từ 'đang' là:", a: ["Số từ", "Trạng ngữ", "Động từ chính", "Phó từ chỉ thời gian"], dung: 3, gt: "Phó từ đi kèm động từ để bổ sung ý nghĩa; 'đang' chỉ thời gian hiện tại.", cd: "Phó từ" },
+      { q: "Khi viết bài văn phân tích đặc điểm nhân vật, mỗi đặc điểm nêu ra cần đi kèm:", a: ["Một câu cảm thán", "Một bài thơ khác", "Bằng chứng là chi tiết cụ thể trong tác phẩm", "Lời khen tác giả"], dung: 2, gt: "Nêu đặc điểm rồi dẫn chi tiết (lời nói, hành động, suy nghĩ của nhân vật) để chứng minh.", cd: "Phân tích nhân vật" },
+    ]},
+    { thu: 4, mon: "toan", ten: "Toán · Đề luyện Đại số", cauHoi: [
+      { q: "So sánh −2/5 và −1/3:", a: ["−2/5 > −1/3", "−2/5 < −1/3", "−2/5 = −1/3", "Không so sánh được"], dung: 1, gt: "Quy đồng: −6/15 và −5/15; −6 < −5 nên −2/5 < −1/3.", cd: "So sánh số hữu tỉ" },
+      { q: "Kết quả của 3/4 : (−3/8) là:", a: ["−2", "2", "−9/32", "−1/2"], dung: 0, gt: "3/4 · (−8/3) = −24/12 = −2.", cd: "Nhân chia số hữu tỉ" },
+      { q: "Tìm x biết |x| = 2,5.", a: ["x = 2,5", "x = 2,5 hoặc x = −2,5", "x = −2,5", "Không có x"], dung: 1, gt: "Hai số đối nhau có cùng giá trị tuyệt đối.", cd: "Giá trị tuyệt đối" },
+      { q: "Giá trị của √0,25 là:", a: ["0,5", "0,05", "0,125", "5"], dung: 0, gt: "0,5 · 0,5 = 0,25.", cd: "Căn bậc hai" },
+      { q: "Viết (3²)³ dưới dạng một luỹ thừa:", a: ["3⁶", "3⁵", "9⁵", "3⁹"], dung: 0, gt: "Luỹ thừa của luỹ thừa: nhân hai số mũ, 2 · 3 = 6.", cd: "Luỹ thừa" },
+      { q: "Làm tròn số 12,345 với độ chính xác 0,05 được:", a: ["12,35", "12,4", "12,3", "12"], dung: 2, gt: "Độ chính xác 0,05 nghĩa là làm tròn đến hàng phần mười: 12,3.", cd: "Làm tròn" },
+      { q: "Tìm x biết 3/4 · x − 1/2 = 1.", a: ["x = 2/3", "x = 9/8", "x = 3/8", "x = 2"], dung: 3, gt: "3/4 · x = 1 + 1/2 = 3/2, nên x = 3/2 : 3/4 = 2.", cd: "Tìm x" },
+    ]},
+    { thu: 5, mon: "toan", ten: "Toán · Đề luyện Hình học", cauHoi: [
+      { q: "Tia Oz là tia phân giác của góc xOy = 120°. Số đo góc yOz là:", a: ["120°", "240°", "60°", "30°"], dung: 2, gt: "120° : 2 = 60°.", cd: "Tia phân giác" },
+      { q: "Cho a // b. Góc A₁ = 65° và góc B₁ là hai góc đồng vị. Số đo góc B₁ là:", a: ["115°", "25°", "65°", "90°"], dung: 2, gt: "Hai đường thẳng song song thì hai góc đồng vị bằng nhau.", cd: "Tính chất song song" },
+      { q: "Trong một định lí, phần 'giả thiết' là:", a: ["Điều phải suy ra", "Hình vẽ", "Lời giải", "Điều đã cho"], dung: 3, gt: "Giả thiết là điều cho biết; kết luận là điều cần suy ra.", cd: "Định lí" },
+      { q: "Tam giác ABC vuông tại A có AB = AC. Số đo góc B là:", a: ["90°", "60°", "30°", "45°"], dung: 3, gt: "Tam giác vuông cân có hai góc nhọn bằng 45°.", cd: "Tam giác vuông cân" },
+      { q: "Tam giác ABC có AB = AC, D là trung điểm BC. Chứng minh ΔABD = ΔACD bằng trường hợp:", a: ["g.c.g", "Cạnh huyền – cạnh góc vuông", "c.c.c", "Không chứng minh được"], dung: 2, gt: "AB = AC, BD = CD, AD là cạnh chung.", cd: "Chứng minh với tam giác cân" },
+      { q: "Cho ΔABC = ΔDEF, góc A = 40°, góc E = 75°. Số đo góc C là:", a: ["65°", "75°", "40°", "115°"], dung: 0, gt: "Góc B = góc E = 75°; góc C = 180° − 40° − 75° = 65°.", cd: "Đỉnh tương ứng" },
+      { q: "Hai điểm phân biệt M và N cùng cách đều hai đầu đoạn thẳng AB. Khi đó đường thẳng MN là:", a: ["Đường trung trực của AB", "Đường thẳng song song với AB", "Tia phân giác của góc AMB", "Đường thẳng trùng với AB"], dung: 0, gt: "M và N đều nằm trên đường trung trực của AB nên đường thẳng MN chính là đường trung trực đó.", cd: "Đường trung trực" },
+    ]},
+    { thu: 6, mon: "khtn", ten: "KHTN · La bàn, nam châm điện", cauHoi: [
+      { q: "Vì sao kim la bàn luôn chỉ hướng Bắc – Nam?", a: ["Vì Trái Đất có từ trường, giống một nam châm khổng lồ", "Vì kim la bàn rất nhẹ", "Vì gió thổi theo hướng Bắc – Nam", "Vì Mặt Trời hút kim la bàn"], dung: 0, gt: "Kim la bàn là một nam châm nhỏ, chịu tác dụng của từ trường Trái Đất.", cd: "Từ trường Trái Đất" },
+      { q: "Khi dùng la bàn để xác định hướng, cần lưu ý điều gì?", a: ["Đặt la bàn cạnh điện thoại, loa", "Cầm la bàn dựng đứng", "Chỉ dùng vào ban đêm", "Đặt la bàn xa nam châm và các vật có từ tính"], dung: 3, gt: "Nam châm và vật bằng sắt ở gần làm kim la bàn lệch hướng.", cd: "La bàn" },
+      { q: "Nam châm điện có cấu tạo gồm:", a: ["Một thanh thép sơn hai màu", "Hai thanh nam châm ghép lại", "Ống dây dẫn có lõi sắt non, nối với nguồn điện", "Một cuộn dây đồng không nối với gì"], dung: 2, gt: "Dòng điện chạy qua ống dây tạo ra từ trường; lõi sắt non làm từ trường mạnh lên.", cd: "Nam châm điện" },
+      { q: "Khi ngắt dòng điện, nam châm điện:", a: ["Vẫn hút sắt như cũ", "Hút mạnh hơn", "Mất từ tính", "Đổi thành nam châm vĩnh cửu"], dung: 2, gt: "Từ trường của nam châm điện chỉ tồn tại khi có dòng điện chạy qua ống dây.", cd: "Nam châm điện" },
+      { q: "Muốn nam châm điện tự chế hút được nhiều ghim sắt hơn, có thể:", a: ["Giảm số pin", "Tăng số pin hoặc quấn thêm vòng dây", "Rút lõi sắt ra", "Dùng dây ngắn hơn và quấn ít vòng hơn"], dung: 1, gt: "Dòng điện lớn hơn hoặc nhiều vòng dây hơn thì lực từ mạnh hơn.", cd: "Nam châm điện" },
+      { q: "Đổi chiều nối hai cực của pin vào nam châm điện thì:", a: ["Nam châm điện mất từ tính", "Lực từ tăng gấp đôi", "Hai cực từ của nam châm điện đổi chỗ cho nhau", "Không có gì thay đổi về cực từ"], dung: 2, gt: "Đổi chiều dòng điện thì chiều từ trường đổi, cực Bắc và cực Nam đổi chỗ.", cd: "Nam châm điện" },
+      { q: "Thiết bị nào sau đây có dùng nam châm điện?", a: ["Bếp năng lượng mặt trời", "Cần cẩu hút sắt vụn", "Gương soi", "Đàn ghi-ta gỗ"], dung: 1, gt: "Cần cẩu dùng nam châm điện: bật điện để hút sắt, ngắt điện để thả.", cd: "Nam châm điện" },
+    ]},
+  ],
+  docTruoc: [
+    { mon: "Toán", tieuDe: "Tuần sau: kiểm tra cuối kì I", noiDung: "Trước ngày thi: xem lại vở ghi lỗi sai, không làm thêm bài mới quá khó. Trong giờ thi: đọc hết đề, làm câu dễ trước; bài hình vẽ bằng thước và bút chì, ghi giả thiết kết luận; còn thời gian thì thay đáp số vào kiểm tra lại bài tìm x." },
+    { mon: "KHTN", tieuDe: "Tuần sau: kiểm tra cuối kì I", noiDung: "Năm công thức và quy tắc cần thuộc: số proton = số electron; quy tắc hoá trị x·a = y·b; v = s : t và 1 m/s = 3,6 km/h; tần số = số dao động : thời gian (giây); góc phản xạ = góc tới. Tối trước ngày thi đọc lại phần 'cần nhớ' của các bài soạn KHTN từ tuần 2." },
+    { mon: "Tiếng Anh", tieuDe: "Tuần sau: kiểm tra cuối kì I — động từ quá khứ bất quy tắc cần thuộc", noiDung: "go – went, do – did, have – had, make – made, see – saw, buy – bought, eat – ate, give – gave, take – took, come – came, teach – taught, grow – grew. Viết mỗi cặp một lần rồi che cột bên phải tự đọc lại." },
+  ],
+};

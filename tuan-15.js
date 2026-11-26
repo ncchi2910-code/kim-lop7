@@ -1,0 +1,67 @@
+/* TUẦN 15 (14–20/12/2026) — Toán: Đại ôn chương I–II; Hình vẽ hình với GeoGebra, ôn chương III. Văn: Bài 5 Màu sắc trăm miền — Tháng Giêng, mơ về trăng non rét ngọt; Thực hành tiếng Việt tr. 110; Chuyện cơm hến. Anh: Unit 6 Communication, Skills 1, Skills 2, Looking back. KHTN: Bài 16 Sự phản xạ ánh sáng, Bài 17 Ảnh của vật qua gương phẳng. Sử: Bài 9 (tiết 2). Địa: Bài 12 Thực hành Cộng hoà Nam Phi. */
+window.KIM_WEEKS = window.KIM_WEEKS || {};
+window.KIM_WEEKS[15] = {
+  tuan: 15,
+  ten: "Gương phẳng và mùa xuân đất Bắc",
+  icon: "🪞",
+  monHoc: [
+    { mon: "Toán", icon: "➗", hoc: "Đại số: ôn chương I Số hữu tỉ và chương II Số thực theo đề cương. Hình: hoạt động thực hành Vẽ hình đơn giản với phần mềm GeoGebra (khoảng tr. 109–111) và ôn chương III Góc và đường thẳng song song.", vap: "Căn bậc hai số học luôn không âm: √49 = 7, không viết ±7. Góc so le trong và đồng vị chỉ bằng nhau khi hai đường thẳng song song; hai góc trong cùng phía thì bù nhau." },
+    { mon: "Ngữ văn", icon: "✍️", hoc: "Bài 5 Màu sắc trăm miền: Tri thức ngữ văn (tr. 106: tuỳ bút, tản văn), Tháng Giêng, mơ về trăng non rét ngọt của Vũ Bằng (tr. 107–109), Thực hành tiếng Việt tr. 110, Chuyện cơm hến của Hoàng Phủ Ngọc Tường (tr. 111–115).", vap: "Tuỳ bút và tản văn đều là văn xuôi thể hiện rõ cái 'tôi' của người viết; tuỳ bút thiên về cảm xúc, chất trữ tình, tản văn ngắn gọn, thường nêu suy nghĩ từ một hiện tượng đời sống. Khi đọc hai văn bản này cần tìm xem người viết yêu, nhớ, tự hào điều gì." },
+    { mon: "Tiếng Anh", icon: "🇬🇧", hoc: "Unit 6: Communication (tr. 64–65: hỏi thông tin chi tiết về một ngôi trường), Skills 1 (tr. 66: đọc về trường Quốc học Huế), Skills 2 (tr. 67: nghe, viết đoạn văn về hoạt động ngoài trời ở trường), Looking back (tr. 68).", vap: "on + ngày có số (on 15th May, on Monday morning); in the morning nhưng at night, at noon. Đoạn văn về trường nên có: tên trường, vị trí, số lớp, cơ sở vật chất, hoạt động em thích." },
+    { mon: "KHTN", icon: "🔬", hoc: "Bài 16 Sự phản xạ ánh sáng (khoảng tr. 78–81): tia tới, tia phản xạ, pháp tuyến, góc tới, góc phản xạ, định luật phản xạ ánh sáng, phản xạ và phản xạ khuếch tán. Bài 17 Ảnh của vật qua gương phẳng (khoảng tr. 82–85): tính chất ảnh, hai cách dựng ảnh.", vap: "Góc tới và góc phản xạ đo so với pháp tuyến. Đề cho góc giữa tia tới và mặt gương thì phải lấy 90° trừ đi mới ra góc tới. Ảnh qua gương phẳng là ảnh ảo, lớn bằng vật, cách gương bằng vật." },
+    { mon: "Sử – Địa", icon: "🗺️", hoc: "Lịch sử: Bài 9 tiết 2 — sau khi Ngô Quyền mất đất nước rơi vào loạn 12 sứ quân; Đinh Bộ Lĩnh dẹp loạn, thống nhất đất nước (cuối năm 967). Địa lí: Bài 12 Thực hành: Tìm hiểu khái quát Cộng hoà Nam Phi.", vap: "Đinh Bộ Lĩnh được tôn là Vạn Thắng Vương; căn cứ ở Hoa Lư (Ninh Bình). Cộng hoà Nam Phi là nền kinh tế phát triển hàng đầu châu Phi, nổi tiếng về khai thác vàng và kim cương." },
+  ],
+  monKhac: "GDCD ôn tập · Tin học Bài 7 (tiếp) · Công nghệ ôn tập · HĐTN Chủ đề 5. Kim nên bắt đầu ôn Sử – Địa, GDCD theo đề cương từ tuần này, mỗi tối một bài.",
+  ngay: [
+    { thu: 2, mon: "anh", ten: "Anh · Unit 6 Communication, Skills", cauHoi: [
+      { q: "Quoc Hoc – Hue is one of the ______ schools in Viet Nam. It was founded in 1896.", a: ["newest", "oldest", "smallest", "noisiest"], dung: 1, gt: "Thành lập năm 1896 nên là một trong những trường lâu đời nhất (oldest).", cd: "Đọc hiểu Skills 1" },
+      { q: "______ do students do in the school garden? – They grow vegetables.", a: ["Where", "When", "What", "Who"], dung: 2, gt: "Câu trả lời nói về việc làm nên hỏi bằng What.", cd: "Hỏi thông tin" },
+      { q: "Our school has modern ______ like a swimming pool and computer rooms.", a: ["facilities", "exams", "subjects", "uniforms"], dung: 0, gt: "facilities = cơ sở vật chất (bể bơi, phòng máy).", cd: "Từ vựng Unit 6" },
+      { q: "The Temple of Literature – Imperial Academy is ______ Ha Noi.", a: ["in", "on", "at", "to"], dung: 0, gt: "in + thành phố.", cd: "Giới từ nơi chốn" },
+      { q: "My birthday is ______ 15th May.", a: ["in", "at", "from", "on"], dung: 3, gt: "on + ngày cụ thể.", cd: "Giới từ thời gian" },
+      { q: "They often play football ______ the afternoon.", a: ["in", "on", "at", "by"], dung: 0, gt: "in the morning / afternoon / evening.", cd: "Giới từ thời gian" },
+      { q: "Chu Van An is a well-known teacher. 'Well-known' means ______.", a: ["young", "strict", "famous", "friendly"], dung: 2, gt: "well-known = famous = nổi tiếng.", cd: "Từ vựng Unit 6" },
+    ]},
+    { thu: 3, mon: "van", ten: "Văn · Tuỳ bút và tản văn", cauHoi: [
+      { q: "Tháng Giêng, mơ về trăng non rét ngọt là của tác giả nào, trích từ tác phẩm nào?", a: ["Thạch Lam – Hà Nội băm sáu phố phường", "Vũ Bằng – Thương nhớ mười hai", "Tô Hoài – Dế Mèn phiêu lưu kí", "Hoàng Phủ Ngọc Tường – Huế di tích và con người"], dung: 1, gt: "Thương nhớ mười hai là tập tuỳ bút Vũ Bằng viết về mười hai tháng của miền Bắc trong nỗi nhớ quê.", cd: "Tháng Giêng" },
+      { q: "Văn bản Tháng Giêng, mơ về trăng non rét ngọt thuộc thể loại nào?", a: ["Tuỳ bút", "Truyện ngắn", "Thơ tự do", "Văn bản thông tin"], dung: 0, gt: "Tuỳ bút: văn xuôi ghi lại cảm xúc, suy nghĩ của tác giả một cách phóng khoáng.", cd: "Thể loại" },
+      { q: "Đặc điểm nổi bật của tuỳ bút là gì?", a: ["Có cốt truyện gay cấn", "Có nhiều nhân vật đối thoại", "Thể hiện rõ cái 'tôi' và cảm xúc của tác giả, ngôn ngữ giàu chất thơ", "Chỉ nêu số liệu chính xác"], dung: 2, gt: "Đọc tuỳ bút là đọc tình cảm, suy nghĩ của chính người viết.", cd: "Thể loại" },
+      { q: "Nội dung chính của Tháng Giêng, mơ về trăng non rét ngọt là:", a: ["Hướng dẫn cách đón Tết", "Kể chuyện đi chơi xuân với bạn", "Miêu tả mùa xuân ở miền Nam", "Nỗi nhớ thương da diết mùa xuân đất Bắc của người xa quê"], dung: 3, gt: "Vũ Bằng viết khi sống ở miền Nam, nhớ về mùa xuân Hà Nội.", cd: "Tháng Giêng" },
+      { q: "Chuyện cơm hến của tác giả nào và viết về món ăn của vùng nào?", a: ["Vũ Bằng – Hà Nội", "Nguyễn Tuân – Sài Gòn", "Hoàng Phủ Ngọc Tường – xứ Huế", "Thạch Lam – Hải Phòng"], dung: 2, gt: "Cơm hến là món ăn bình dân nổi tiếng của Huế.", cd: "Chuyện cơm hến" },
+      { q: "Chuyện cơm hến thuộc thể loại nào?", a: ["Tản văn", "Truyện ngụ ngôn", "Thơ năm chữ", "Kịch"], dung: 0, gt: "Tản văn: văn xuôi ngắn gọn, nêu cảm nghĩ của người viết từ một hiện tượng đời sống.", cd: "Thể loại" },
+      { q: "Theo tác giả, nét riêng của món cơm hến là gì?", a: ["Phải ăn thật nóng", "Dùng nhiều thịt bò", "Nấu bằng cơm nguội và có vị rất cay", "Có vị ngọt như chè"], dung: 2, gt: "Hai chi tiết tác giả nhấn mạnh: cơm nguội và vị cay, cũng là nét ẩm thực của người Huế.", cd: "Chuyện cơm hến" },
+    ]},
+    { thu: 4, mon: "toan", ten: "Toán · Ôn chương I, II", cauHoi: [
+      { q: "Căn bậc hai số học của 49 là:", a: ["−7", "7 và −7", "24,5", "7"], dung: 3, gt: "Căn bậc hai số học là số không âm: √49 = 7.", cd: "Căn bậc hai" },
+      { q: "Số nào sau đây là số vô tỉ?", a: ["0,5", "√2", "1/3", "√9"], dung: 1, gt: "√2 = 1,41421… là số thập phân vô hạn không tuần hoàn. √9 = 3 là số hữu tỉ.", cd: "Số vô tỉ" },
+      { q: "Giá trị tuyệt đối của −3,5 là:", a: ["3,5", "−3,5", "0", "7"], dung: 0, gt: "Giá trị tuyệt đối là khoảng cách đến số 0 nên luôn không âm.", cd: "Giá trị tuyệt đối" },
+      { q: "Làm tròn số 3,14159 đến hàng phần trăm được:", a: ["3,15", "3,1", "3,14", "3,142"], dung: 2, gt: "Chữ số hàng phần nghìn là 1 (nhỏ hơn 5) nên giữ nguyên chữ số 4.", cd: "Làm tròn" },
+      { q: "Kết quả của 2³ · 2² là:", a: ["64", "12", "32", "10"], dung: 2, gt: "Nhân hai luỹ thừa cùng cơ số: cộng số mũ, 2⁵ = 32.", cd: "Luỹ thừa" },
+      { q: "Phân số 1/3 viết dưới dạng số thập phân là:", a: ["0,3", "0,(3)", "0,33", "3,0"], dung: 1, gt: "1 : 3 = 0,333… là số thập phân vô hạn tuần hoàn, chu kì 3.", cd: "Số thập phân vô hạn tuần hoàn" },
+      { q: "So sánh √10 và 3:", a: ["√10 < 3", "√10 = 3", "√10 > 3", "Không so sánh được"], dung: 2, gt: "3 = √9, mà 10 > 9 nên √10 > √9.", cd: "So sánh số thực" },
+    ]},
+    { thu: 5, mon: "toan", ten: "Toán · Ôn chương III", cauHoi: [
+      { q: "Hai góc đối đỉnh thì:", a: ["Bù nhau", "Phụ nhau", "Kề nhau", "Bằng nhau"], dung: 3, gt: "Tính chất: hai góc đối đỉnh thì bằng nhau.", cd: "Góc đối đỉnh" },
+      { q: "Hai góc kề bù, một góc bằng 65°. Góc còn lại bằng:", a: ["25°", "115°", "65°", "295°"], dung: 1, gt: "Hai góc kề bù có tổng 180°: 180° − 65° = 115°.", cd: "Góc kề bù" },
+      { q: "Cho a // b, đường thẳng c cắt a và b. Một góc so le trong bằng 70° thì góc so le trong với nó bằng:", a: ["110°", "20°", "90°", "70°"], dung: 3, gt: "Hai đường thẳng song song thì hai góc so le trong bằng nhau.", cd: "Tính chất song song" },
+      { q: "Cho a // b, đường thẳng c cắt a và b. Hai góc trong cùng phía, một góc bằng 70° thì góc kia bằng:", a: ["70°", "20°", "180°", "110°"], dung: 3, gt: "Hai góc trong cùng phía bù nhau: 180° − 70° = 110°.", cd: "Tính chất song song" },
+      { q: "Tiên đề Euclid phát biểu rằng qua một điểm ở ngoài một đường thẳng:", a: ["Có vô số đường thẳng song song với đường thẳng đó", "Chỉ có một đường thẳng song song với đường thẳng đó", "Không có đường thẳng nào song song với đường thẳng đó", "Có đúng hai đường thẳng song song với đường thẳng đó"], dung: 1, gt: "Chỉ có một, đây là tiên đề về đường thẳng song song.", cd: "Tiên đề Euclid" },
+      { q: "Tia Oz là tia phân giác của góc xOy = 80°. Số đo góc xOz là:", a: ["80°", "40°", "160°", "20°"], dung: 1, gt: "Tia phân giác chia góc thành hai góc bằng nhau: 80° : 2 = 40°.", cd: "Tia phân giác" },
+      { q: "Hai đường thẳng phân biệt a và b cùng vuông góc với đường thẳng c thì:", a: ["a ⊥ b", "a cắt b", "a // b", "a trùng b"], dung: 2, gt: "Hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ ba thì song song với nhau.", cd: "Dấu hiệu song song" },
+    ]},
+    { thu: 6, mon: "khtn", ten: "KHTN · Phản xạ ánh sáng, gương phẳng", cauHoi: [
+      { q: "Góc tới là góc tạo bởi:", a: ["Tia tới và mặt gương", "Tia tới và tia phản xạ", "Tia phản xạ và mặt gương", "Tia tới và pháp tuyến tại điểm tới"], dung: 3, gt: "Cả góc tới và góc phản xạ đều đo so với pháp tuyến.", cd: "Thuật ngữ phản xạ" },
+      { q: "Tia tới hợp với pháp tuyến một góc 30°. Góc phản xạ bằng:", a: ["30°", "60°", "90°", "150°"], dung: 0, gt: "Định luật phản xạ ánh sáng: góc phản xạ bằng góc tới.", cd: "Định luật phản xạ" },
+      { q: "Tia tới hợp với mặt gương một góc 30°. Góc tới bằng:", a: ["30°", "120°", "90°", "60°"], dung: 3, gt: "Góc tới đo so với pháp tuyến: 90° − 30° = 60°.", cd: "Định luật phản xạ" },
+      { q: "Chiếu tia sáng vuông góc với mặt gương phẳng. Góc phản xạ bằng:", a: ["0°", "90°", "45°", "180°"], dung: 0, gt: "Tia tới trùng với pháp tuyến nên góc tới bằng 0°, góc phản xạ cũng bằng 0°; tia phản xạ quay ngược lại theo đường cũ.", cd: "Định luật phản xạ" },
+      { q: "Ảnh của vật qua gương phẳng có tính chất gì?", a: ["Ảnh thật, lớn bằng vật", "Ảnh ảo, lớn bằng vật", "Ảnh ảo, nhỏ hơn vật", "Ảnh thật, lớn hơn vật"], dung: 1, gt: "Ảnh không hứng được trên màn chắn (ảnh ảo) và có độ lớn bằng vật.", cd: "Ảnh qua gương phẳng" },
+      { q: "Kim đứng cách gương phẳng 1,2 m. Ảnh của Kim cách Kim bao xa?", a: ["2,4 m", "1,2 m", "0,6 m", "3,6 m"], dung: 0, gt: "Ảnh cách gương 1,2 m, bằng khoảng cách từ Kim đến gương; Kim cách ảnh 1,2 + 1,2 = 2,4 m.", cd: "Ảnh qua gương phẳng" },
+      { q: "Nhìn xuống mặt hồ phẳng lặng thấy ảnh hàng cây, nhưng khi mặt hồ gợn sóng thì không thấy rõ ảnh nữa. Lí do là:", a: ["Mặt nước gợn sóng không phản xạ ánh sáng", "Mặt nước gợn sóng gây ra phản xạ khuếch tán", "Ánh sáng bị nước hấp thụ hết", "Hàng cây không còn phát ra ánh sáng"], dung: 1, gt: "Mặt không nhẵn làm các tia phản xạ đi theo mọi hướng nên không tạo được ảnh rõ.", cd: "Phản xạ khuếch tán" },
+    ]},
+  ],
+  docTruoc: [
+    { mon: "Toán", tieuDe: "Tuần sau: ôn chương V và chương IV, làm đề luyện", noiDung: "Mỗi tối làm nửa đề cương Toán: một bài tính (thứ tự phép tính, luỹ thừa, căn), một bài tìm x, một bài biểu đồ và một bài hình có chứng minh hai tam giác bằng nhau. Bài hình luôn làm theo bốn bước: vẽ hình, ghi giả thiết kết luận, tìm cặp tam giác, viết lời giải." },
+    { mon: "KHTN", tieuDe: "Tuần sau: chương VI Từ — Bài 18 Nam châm · Bài 19 Từ trường", noiDung: "Nam châm hút sắt, thép và có hai cực: cực Bắc (N) và cực Nam (S). Hai cực cùng tên đẩy nhau, khác tên hút nhau. Thử: lấy nam châm dán tủ lạnh, xem nó hút được những vật nào trong nhà (thìa inox, đồng xu, kẹp giấy, lon nhôm) và ghi lại." },
+    { mon: "Tiếng Anh", tieuDe: "Tuần sau: Review 2 — ôn từ vựng Unit 4, 5, 6", noiDung: "Unit 4: composer, exhibition, portrait, puppet show, musical instrument. Unit 5: pork, beef, eel, omelette, spring rolls, flour, butter, pepper, broth. Unit 6: entrance exam, gifted, facilities, laboratory, midterm, well-known. Mỗi tối viết lại 10 từ không nhìn vở, sai từ nào viết lại ba lần." },
+  ],
+};

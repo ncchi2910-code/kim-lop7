@@ -1,0 +1,67 @@
+/* TUẦN 18 (04–10/01/2027) — Kiểm tra cuối kì I (theo config KIEM_TRA). Năm lượt ôn là năm đề thử ngắn tổng hợp cả học kì. Đọc trước: nội dung đầu học kì II. */
+window.KIM_WEEKS = window.KIM_WEEKS || {};
+window.KIM_WEEKS[18] = {
+  tuan: 18,
+  ten: "Kiểm tra cuối kì I",
+  icon: "🏁",
+  monHoc: [
+    { mon: "Toán", icon: "➗", hoc: "Kiểm tra cuối kì I: Đại số chương I, II, V; Hình học chương III, IV. Sau kiểm tra, trường thường chữa bài và bắt đầu chương VI Tỉ lệ thức.", vap: "Trình bày: mỗi phép biến đổi viết một dòng, dấu bằng thẳng hàng. Bài hình thiếu hình vẽ hoặc thiếu lí do thường bị trừ điểm dù hướng làm đúng." },
+    { mon: "Ngữ văn", icon: "✍️", hoc: "Kiểm tra cuối kì I: đọc hiểu (thơ bốn chữ, năm chữ, truyện, tuỳ bút hoặc tản văn) và viết bài văn. Sau kiểm tra chuẩn bị Bài 6 Bài học cuộc sống (truyện ngụ ngôn, tục ngữ) của tập 2.", vap: "Chia thời gian: đọc hiểu khoảng một phần ba thời gian, bài viết hai phần ba. Bài viết phải đủ mở bài, thân bài, kết bài; lập dàn ý 5 phút trước khi viết." },
+    { mon: "Tiếng Anh", icon: "🇬🇧", hoc: "Kiểm tra cuối kì I Unit 1–6: nghe, ngữ âm, từ vựng và ngữ pháp, đọc hiểu, viết câu hoặc đoạn văn ngắn.", vap: "Bài viết lại câu: xác định thì của câu gốc trước. Bài nghe: đọc câu hỏi trước khi băng chạy, gạch chân từ khoá." },
+    { mon: "KHTN", icon: "🔬", hoc: "Kiểm tra cuối kì I: Hoá học (nguyên tử, nguyên tố, bảng tuần hoàn, phân tử, liên kết, hoá trị), Vật lí (tốc độ, âm thanh, ánh sáng, từ). Học kì II chuyển sang phần Sinh học, bắt đầu từ Bài 21.", vap: "Bài tính tốc độ phải đổi đơn vị trước khi tính (phút ra giờ, km ra m). Bài vẽ tia phản xạ phải vẽ pháp tuyến bằng nét đứt và đánh dấu hai góc bằng nhau." },
+    { mon: "Sử – Địa", icon: "🗺️", hoc: "Kiểm tra cuối kì I theo đề cương. Học kì II: Lịch sử tiếp tục phần Việt Nam (Đại Cồ Việt thời Đinh – Tiền Lê, nhà Lý), Địa lí sang châu Mỹ.", vap: "Đọc kĩ yêu cầu 'dựa vào lược đồ', 'dựa vào bảng số liệu' để lấy thông tin từ đó, không chỉ viết theo trí nhớ." },
+  ],
+  monKhac: "Lịch kiểm tra từng môn theo thông báo của trường; mẹ có thể sửa tuần kiểm tra trong config.js (KIEM_TRA) nếu trường thi sớm hoặc muộn hơn.",
+  ngay: [
+    { thu: 2, mon: "anh", ten: "Anh · Đề thử cuối kì I", cauHoi: [
+      { q: "My dad ______ jogging every morning.", a: ["goes", "go", "going", "went"], dung: 0, gt: "every morning là dấu hiệu hiện tại đơn; chủ ngữ số ít nên thêm -es.", cd: "Hiện tại đơn" },
+      { q: "Vegetables are good for your health, ______ you should eat more of them.", a: ["but", "or", "so", "because"], dung: 2, gt: "so = vì vậy, nối nguyên nhân với kết quả.", cd: "Câu ghép" },
+      { q: "______ you take part in the clean-up activity last Sunday?", a: ["Do", "Did", "Does", "Were"], dung: 1, gt: "last Sunday → quá khứ đơn; câu hỏi dùng Did + động từ nguyên mẫu.", cd: "Quá khứ đơn" },
+      { q: "Her painting is different ______ mine.", a: ["as", "with", "from", "than"], dung: 2, gt: "different from.", cd: "So sánh like/as/different" },
+      { q: "How ______ bottles of water do we need for the picnic?", a: ["many", "much", "lot", "any"], dung: 0, gt: "bottles đếm được, số nhiều nên dùng How many.", cd: "How much / How many" },
+      { q: "We have English lessons ______ Monday and Thursday.", a: ["in", "at", "on", "for"], dung: 2, gt: "on + thứ trong tuần.", cd: "Giới từ thời gian" },
+      { q: "A school for ______ students is a school for very intelligent children.", a: ["gifted", "lazy", "outdoor", "royal"], dung: 0, gt: "gifted students = học sinh năng khiếu.", cd: "Từ vựng Unit 6" },
+    ]},
+    { thu: 3, mon: "van", ten: "Văn · Đề thử cuối kì I", cauHoi: [
+      { q: "Các dòng thơ năm chữ thường được ngắt nhịp như thế nào?", a: ["4/4", "2/2/2", "2/3 hoặc 3/2", "6/8"], dung: 2, gt: "Thơ năm chữ thường ngắt nhịp 2/3 hoặc 3/2; thơ bốn chữ thường ngắt 2/2.", cd: "Thể thơ" },
+      { q: "Chủ đề chung của các văn bản trong Bài 4 Giai điệu đất nước là:", a: ["Tình yêu quê hương, đất nước", "Tình cảm gia đình", "Thế giới tuổi thơ", "Bài học từ truyện ngụ ngôn"], dung: 0, gt: "Mùa xuân nho nhỏ, Gò Me đều thể hiện tình yêu quê hương đất nước.", cd: "Chủ đề" },
+      { q: "Câu 'Trẻ em như búp trên cành' dùng biện pháp tu từ nào?", a: ["Nhân hoá", "Hoán dụ", "Nói quá", "So sánh"], dung: 3, gt: "Có từ so sánh 'như', đối chiếu trẻ em với búp non trên cành.", cd: "Biện pháp tu từ" },
+      { q: "Tác dụng thường gặp của điệp ngữ là:", a: ["Làm câu ngắn lại", "Nhấn mạnh ý và tạo nhịp điệu cho câu thơ, câu văn", "Che giấu cảm xúc", "Thay cho dấu chấm câu"], dung: 1, gt: "Lặp lại từ ngữ có chủ ý để nhấn mạnh và tạo âm hưởng.", cd: "Biện pháp tu từ" },
+      { q: "Khi trả lời câu 'Nêu tác dụng của biện pháp tu từ trong câu thơ', trình tự hợp lí là:", a: ["Chép lại câu thơ → khen câu thơ hay", "Nêu tên tác giả → kể tiểu sử", "Gọi tên biện pháp → chỉ ra từ ngữ thể hiện → nêu tác dụng về hình ảnh và cảm xúc", "Nêu cảm nghĩ về cả bài thơ"], dung: 2, gt: "Đủ ba bước thì mới được trọn điểm câu này.", cd: "Đọc hiểu" },
+      { q: "Yêu cầu quan trọng nhất khi tóm tắt một văn bản là:", a: ["Chép lại nguyên văn các đoạn hay", "Thêm ý kiến riêng của mình vào", "Ngắn gọn, đủ ý chính và trung thành với văn bản gốc", "Dài bằng văn bản gốc"], dung: 2, gt: "Tóm tắt là trình bày lại ngắn gọn nội dung chính, không thêm bớt làm sai ý.", cd: "Tóm tắt văn bản" },
+      { q: "Đoạn văn ghi lại cảm xúc sau khi đọc một bài thơ bốn chữ hoặc năm chữ cần có:", a: ["Chỉ cần chép lại bài thơ", "Câu giới thiệu bài thơ và tác giả, cảm xúc về nội dung và nghệ thuật, câu khái quát", "Tiểu sử đầy đủ của tác giả", "Lời kể lại một câu chuyện khác"], dung: 1, gt: "Mở đoạn giới thiệu, thân đoạn nêu cảm xúc kèm dẫn chứng, kết đoạn khái quát.", cd: "Viết đoạn văn" },
+    ]},
+    { thu: 4, mon: "toan", ten: "Toán · Đề thử Đại số", cauHoi: [
+      { q: "Kết quả của (−5/6) + 2/3 là:", a: ["−1/6", "1/6", "−3/2", "−1/3"], dung: 0, gt: "−5/6 + 4/6 = −1/6.", cd: "Cộng trừ số hữu tỉ" },
+      { q: "Giá trị của 2⁴ : 2² · 2 là:", a: ["2", "32", "16", "8"], dung: 3, gt: "Tính từ trái sang phải: 16 : 4 = 4, rồi 4 · 2 = 8.", cd: "Thứ tự phép tính" },
+      { q: "Tìm x không âm biết √x = 3.", a: ["x = 6", "x = 9", "x = 3", "x = 1,5"], dung: 1, gt: "3² = 9 nên √9 = 3.", cd: "Căn bậc hai" },
+      { q: "Sắp xếp các số −1/2; 0; −0,75; 1/4 theo thứ tự tăng dần:", a: ["−0,75; −1/2; 0; 1/4", "−1/2; −0,75; 0; 1/4", "1/4; 0; −1/2; −0,75", "0; 1/4; −1/2; −0,75"], dung: 0, gt: "Đổi ra số thập phân: −0,5; 0; −0,75; 0,25. Số âm nào có giá trị tuyệt đối lớn hơn thì nhỏ hơn.", cd: "So sánh số thực" },
+      { q: "Biểu đồ quạt cho biết 20% trong số 150 học sinh khối 7 tham gia câu lạc bộ cờ vua. Số học sinh tham gia là:", a: ["20", "30", "75", "15"], dung: 1, gt: "150 × 20 : 100 = 30.", cd: "Biểu đồ quạt" },
+      { q: "Giá trị của |−4| − √16 là:", a: ["8", "−8", "4", "0"], dung: 3, gt: "|−4| = 4 và √16 = 4, nên hiệu bằng 0.", cd: "Giá trị tuyệt đối" },
+      { q: "Tìm x biết x + 2/5 = −1/5.", a: ["x = 1/5", "x = 3/5", "x = −1/5", "x = −3/5"], dung: 3, gt: "x = −1/5 − 2/5 = −3/5.", cd: "Quy tắc chuyển vế" },
+    ]},
+    { thu: 5, mon: "toan", ten: "Toán · Đề thử Hình học", cauHoi: [
+      { q: "Tổng ba góc của một tam giác bằng:", a: ["90°", "360°", "270°", "180°"], dung: 3, gt: "Định lí tổng ba góc của tam giác.", cd: "Tổng ba góc" },
+      { q: "Mỗi góc ngoài của tam giác bằng:", a: ["Góc trong kề với nó", "Tổng ba góc trong", "Tổng hai góc trong không kề với nó", "Hiệu hai góc trong"], dung: 2, gt: "Ví dụ góc ngoài tại C bằng góc A cộng góc B.", cd: "Góc ngoài" },
+      { q: "Tam giác ABC cân tại B có góc B = 50°. Số đo góc A là:", a: ["50°", "65°", "80°", "130°"], dung: 1, gt: "Cân tại B thì hai góc đáy là A và C: (180° − 50°) : 2 = 65°.", cd: "Tính góc tam giác cân" },
+      { q: "Cho a // b và c ⊥ a. Khi đó:", a: ["c // b", "c ⊥ b", "c trùng b", "c không cắt b"], dung: 1, gt: "Đường thẳng vuông góc với một trong hai đường thẳng song song thì vuông góc với đường thẳng kia.", cd: "Tính chất song song" },
+      { q: "Hai tam giác vuông ABC (vuông tại A) và A'B'C' (vuông tại A') có BC = B'C', góc B = góc B'. Chúng bằng nhau theo trường hợp:", a: ["Cạnh huyền – cạnh góc vuông", "Hai cạnh góc vuông", "c.c.c", "Cạnh huyền – góc nhọn"], dung: 3, gt: "BC và B'C' là cạnh huyền; góc B và góc B' là góc nhọn.", cd: "Tam giác vuông" },
+      { q: "Điểm nằm trên đường trung trực của một đoạn thẳng thì:", a: ["Là trung điểm của đoạn thẳng đó", "Cách đều hai đầu mút của đoạn thẳng đó", "Nằm ngoài mặt phẳng", "Cách đoạn thẳng một khoảng bằng nửa độ dài của nó"], dung: 1, gt: "Tính chất đường trung trực.", cd: "Đường trung trực" },
+      { q: "Tam giác ABC đều. Góc ngoài tại đỉnh A bằng:", a: ["60°", "120°", "90°", "180°"], dung: 1, gt: "Góc trong bằng 60° nên góc ngoài kề bù với nó bằng 120°.", cd: "Tam giác đều" },
+    ]},
+    { thu: 6, mon: "khtn", ten: "KHTN · Đề thử cuối kì I", cauHoi: [
+      { q: "Nguyên tử sodium có 11 proton trong hạt nhân. Số electron của nguyên tử là:", a: ["11", "12", "22", "23"], dung: 0, gt: "Nguyên tử trung hoà về điện nên số electron bằng số proton.", cd: "Nguyên tử" },
+      { q: "Công thức hoá học của hợp chất tạo bởi Al (hoá trị III) và O (hoá trị II) là:", a: ["AlO", "Al₃O₂", "AlO₃", "Al₂O₃"], dung: 3, gt: "Quy tắc hoá trị: 2 × III = 3 × II.", cd: "Hoá trị" },
+      { q: "Một xe máy đi được 90 km trong 2 giờ. Tốc độ của xe là:", a: ["180 km/h", "92 km/h", "22,5 km/h", "45 km/h"], dung: 3, gt: "v = s : t = 90 : 2 = 45 km/h.", cd: "Tốc độ" },
+      { q: "36 km/h bằng bao nhiêu m/s?", a: ["10 m/s", "3,6 m/s", "129,6 m/s", "36 m/s"], dung: 0, gt: "Chia cho 3,6: 36 : 3,6 = 10 m/s.", cd: "Đổi đơn vị" },
+      { q: "Âm phát ra càng bổng khi:", a: ["Biên độ dao động càng lớn", "Nguồn âm càng to", "Tần số dao động càng lớn", "Âm truyền càng xa"], dung: 2, gt: "Tần số lớn thì âm cao (bổng).", cd: "Độ cao của âm" },
+      { q: "Chiếu một tia sáng tới gương phẳng với góc tới 45°. Góc phản xạ bằng:", a: ["90°", "135°", "45°", "0°"], dung: 2, gt: "Góc phản xạ bằng góc tới.", cd: "Định luật phản xạ" },
+      { q: "Đưa hai cực cùng tên của hai nam châm lại gần nhau thì chúng:", a: ["Đẩy nhau", "Hút nhau", "Không tương tác", "Dính chặt vào nhau"], dung: 0, gt: "Cùng tên đẩy nhau, khác tên hút nhau.", cd: "Tương tác nam châm" },
+    ]},
+  ],
+  docTruoc: [
+    { mon: "Toán", tieuDe: "Học kì II: Bài 20 Tỉ lệ thức · Hình: quan hệ giữa góc và cạnh đối diện trong tam giác", noiDung: "Tỉ lệ thức là đẳng thức của hai tỉ số, ví dụ 2/3 = 4/6. Tính chất quan trọng: nếu a/b = c/d thì a·d = b·c (tích chéo bằng nhau), nhờ đó tìm được số chưa biết. Hình học kì II bắt đầu bằng nhận xét: trong một tam giác, góc đối diện với cạnh lớn hơn là góc lớn hơn." },
+    { mon: "KHTN", tieuDe: "Học kì II: phần Sinh học — Bài 21 Khái quát về trao đổi chất và chuyển hoá năng lượng", noiDung: "Mọi sinh vật đều lấy các chất từ môi trường (thức ăn, nước, khí oxygen), biến đổi chúng để lớn lên và có năng lượng hoạt động, rồi thải chất không cần thiết ra ngoài. Đó là trao đổi chất và chuyển hoá năng lượng. Bài tiếp theo là quang hợp ở cây xanh." },
+    { mon: "Tiếng Anh", tieuDe: "Học kì II: Unit 7 Traffic — từ vựng cần thuộc", noiDung: "traffic jam (tắc đường), traffic lights (đèn giao thông), road sign (biển báo), pavement (vỉa hè), zebra crossing (vạch sang đường), cycle lane (làn xe đạp), helmet (mũ bảo hiểm), seat belt (dây an toàn), passenger (hành khách), vehicle (phương tiện), obey traffic rules (chấp hành luật giao thông). Ngữ pháp sắp học: It để chỉ khoảng cách (It is about 2 km from my house to school), should / shouldn't." },
+  ],
+};

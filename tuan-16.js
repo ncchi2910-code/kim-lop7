@@ -1,0 +1,67 @@
+/* TUẦN 16 (21–27/12/2026) — Toán: Đại ôn chương V và đề luyện; Hình ôn chương IV. Văn: Bài 5 Thực hành tiếng Việt tr. 116 (từ ngữ địa phương), Hội lồng tồng, Viết văn bản tường trình. Anh: Review 2 (Unit 4–6). KHTN: chương VI Từ — Bài 18 Nam châm, Bài 19 Từ trường. Sử – Địa: ôn tập cuối kì I. */
+window.KIM_WEEKS = window.KIM_WEEKS || {};
+window.KIM_WEEKS[16] = {
+  tuan: 16,
+  ten: "Nam châm và hội lồng tồng",
+  icon: "🧲",
+  monHoc: [
+    { mon: "Toán", icon: "➗", hoc: "Đại số: ôn chương V (dữ liệu, biểu đồ quạt, biểu đồ đoạn thẳng) và làm đề luyện tổng hợp chương I, II, V. Hình: ôn chương IV Tam giác bằng nhau, tập trung vào bài chứng minh nhiều ý.", vap: "Bài hình cuối kì thường có ba ý nối nhau: ý sau dùng kết quả ý trước. Làm xong ý a phải ghi rõ kết luận (hai cạnh nào bằng nhau, hai góc nào bằng nhau) để dùng cho ý b." },
+    { mon: "Ngữ văn", icon: "✍️", hoc: "Bài 5: Thực hành tiếng Việt tr. 116 (từ ngữ địa phương), Hội lồng tồng (tr. 117–119), Viết văn bản tường trình (tr. 120–123).", vap: "Văn bản tường trình có thể thức cố định: quốc hiệu, tiêu ngữ, địa điểm và thời gian viết, tên văn bản, nơi nhận, người viết, nội dung sự việc, cam đoan, chữ kí. Lời văn tường trình phải trung thực, rõ thời gian, địa điểm, không viết cảm xúc dài dòng." },
+    { mon: "Tiếng Anh", icon: "🇬🇧", hoc: "Review 2 (tr. 70–71): ôn Language và Skills của Unit 4, 5, 6 — so sánh (like, different from, as … as), some / a lot of, How much / How many, giới từ at / in / on.", vap: "different from (không dùng with); the same as; as + tính từ + as. How many + danh từ đếm được số nhiều; How much + danh từ không đếm được." },
+    { mon: "KHTN", icon: "🔬", hoc: "Chương VI Từ. Bài 18 Nam châm (khoảng tr. 86–89): nam châm, vật liệu có từ tính, hai cực, tương tác giữa hai nam châm. Bài 19 Từ trường (khoảng tr. 90–95): từ trường, từ phổ, đường sức từ.", vap: "Nam châm không hút mọi kim loại: hút sắt, thép, niken, coban; không hút nhôm, đồng. Bên ngoài nam châm, đường sức từ đi ra từ cực Bắc và đi vào cực Nam." },
+    { mon: "Sử – Địa", icon: "🗺️", hoc: "Ôn tập cuối kì I theo đề cương. Lịch sử: Bài 4 Trung Quốc, Bài 5 Ấn Độ, Bài 6 Đông Nam Á, Bài 7 Lào, Bài 8 Cam-pu-chia, Bài 9 buổi đầu độc lập. Địa lí: châu Á (Bài 5–8) và châu Phi (Bài 9–12).", vap: "Sử: mỗi bài ghi 3 mốc thời gian và 2 thành tựu văn hoá lên một thẻ nhỏ. Địa: câu hỏi hay gặp là giải thích đặc điểm khí hậu từ vị trí và địa hình, cần nêu nguyên nhân chứ không chỉ kể tên." },
+  ],
+  monKhac: "GDCD, Tin học, Công nghệ ôn tập và có thể kiểm tra cuối kì sớm trong tuần này · HĐTN Chủ đề 5.",
+  ngay: [
+    { thu: 2, mon: "anh", ten: "Anh · Review 2 (Unit 4–6)", cauHoi: [
+      { q: "This painting is the same ______ that one.", a: ["as", "like", "from", "with"], dung: 0, gt: "Cấu trúc: the same as.", cd: "So sánh like/as/different" },
+      { q: "City life is different ______ country life.", a: ["as", "like", "from", "than"], dung: 2, gt: "Cấu trúc: different from.", cd: "So sánh like/as/different" },
+      { q: "My brother is not as tall ______ me.", a: ["than", "like", "from", "as"], dung: 3, gt: "not as + tính từ + as: không … bằng.", cd: "So sánh like/as/different" },
+      { q: "How ______ butter do we need for the pancakes?", a: ["many", "lots", "much", "some"], dung: 2, gt: "butter không đếm được nên dùng How much.", cd: "How much / How many" },
+      { q: "There are ______ of students in the playground now.", a: ["much", "lots", "many", "very"], dung: 1, gt: "lots of + danh từ số nhiều = rất nhiều.", cd: "some / a lot of" },
+      { q: "The exhibition opens ______ 8 a.m. ______ Sunday.", a: ["at – on", "in – on", "at – in", "on – at"], dung: 0, gt: "at + giờ; on + thứ.", cd: "Giới từ thời gian" },
+      { q: "Spring rolls, omelettes and pancakes are ______.", a: ["ingredients", "drinks", "dishes", "instruments"], dung: 2, gt: "Đây là các món ăn (dishes); ingredients là nguyên liệu.", cd: "Từ vựng Unit 5" },
+    ]},
+    { thu: 3, mon: "van", ten: "Văn · Từ ngữ địa phương, văn bản tường trình", cauHoi: [
+      { q: "Từ ngữ địa phương là gì?", a: ["Từ ngữ được dùng trong cả nước", "Từ ngữ mượn của tiếng nước ngoài", "Từ ngữ chỉ dùng trong sách khoa học", "Từ ngữ chỉ được dùng ở một vùng miền nhất định"], dung: 3, gt: "Trái với từ ngữ toàn dân là từ ngữ địa phương, gắn với một vùng miền.", cd: "Từ ngữ địa phương" },
+      { q: "Các từ 'má, ba, heo, trái thơm' là từ ngữ địa phương của vùng nào?", a: ["Nam Bộ", "Bắc Bộ", "Tây Bắc", "Đồng bằng sông Hồng"], dung: 0, gt: "Từ toàn dân tương ứng: mẹ, bố, lợn, quả dứa.", cd: "Từ ngữ địa phương" },
+      { q: "Các từ 'mô, tê, răng, rứa' (Trung Bộ) tương ứng với những từ toàn dân nào?", a: ["này, nọ, ấy, kia", "đâu, kia, sao, thế", "ai, gì, nào, đâu", "trên, dưới, trong, ngoài"], dung: 1, gt: "mô = đâu, tê = kia, răng = sao, rứa = thế.", cd: "Từ ngữ địa phương" },
+      { q: "Dùng từ ngữ địa phương trong tác phẩm văn học (như trong Chuyện cơm hến) có tác dụng gì?", a: ["Tô đậm màu sắc vùng miền và làm lời văn gần gũi, chân thật", "Làm người đọc không hiểu", "Làm bài văn dài hơn", "Thay cho dấu câu"], dung: 0, gt: "Từ địa phương giúp người đọc cảm nhận được không khí, con người của vùng đất được nói tới.", cd: "Từ ngữ địa phương" },
+      { q: "Hội lồng tồng là lễ hội của dân tộc nào, tên gọi nghĩa là gì?", a: ["Dân tộc Kinh – hội đua thuyền", "Dân tộc Tày, Nùng – hội xuống đồng", "Dân tộc Khơ-me – hội mừng năm mới", "Dân tộc Ê-đê – hội cồng chiêng"], dung: 1, gt: "Lồng tồng nghĩa là xuống đồng; hội mở sau Tết để cầu mùa màng tươi tốt.", cd: "Hội lồng tồng" },
+      { q: "Văn bản tường trình được viết khi nào?", a: ["Khi muốn kể một câu chuyện tưởng tượng", "Khi muốn bày tỏ tình cảm với người thân", "Khi muốn quảng cáo một sản phẩm", "Khi cần trình bày lại một sự việc đã xảy ra để người có trách nhiệm xem xét"], dung: 3, gt: "Ví dụ: tường trình việc làm mất sách thư viện, việc xô xát trong giờ ra chơi.", cd: "Văn bản tường trình" },
+      { q: "Phần đầu của văn bản tường trình phải có những gì?", a: ["Lời chào và lời chúc sức khoẻ", "Một câu thơ mở đầu", "Quốc hiệu, tiêu ngữ, địa điểm và thời gian viết, tên văn bản", "Mục lục"], dung: 2, gt: "Tường trình là văn bản hành chính nên phải theo đúng thể thức.", cd: "Văn bản tường trình" },
+    ]},
+    { thu: 4, mon: "toan", ten: "Toán · Ôn chương V, đề luyện", cauHoi: [
+      { q: "Biểu đồ quạt có bốn phần: 40%, 25%, 20% và phần còn lại. Phần còn lại chiếm:", a: ["25%", "5%", "85%", "15%"], dung: 3, gt: "100% − 40% − 25% − 20% = 15%.", cd: "Biểu đồ quạt" },
+      { q: "Trường có 800 học sinh, 35% đi học bằng xe đạp. Số học sinh đi xe đạp là:", a: ["280", "350", "240", "320"], dung: 0, gt: "800 × 35 : 100 = 280.", cd: "Biểu đồ quạt" },
+      { q: "Dữ liệu 'số học sinh của mỗi lớp khối 7' thuộc loại:", a: ["Không là số, có thể sắp thứ tự", "Không là số, không thể sắp thứ tự", "Số liệu", "Không phải dữ liệu"], dung: 2, gt: "Số học sinh được ghi bằng số.", cd: "Phân loại dữ liệu" },
+      { q: "Nhiệt độ lúc 12 giờ các ngày: Thứ Hai 24°C, Thứ Ba 26°C, Thứ Tư 23°C, Thứ Năm 27°C. Chênh lệch giữa ngày nóng nhất và ngày mát nhất là:", a: ["3°C", "1°C", "4°C", "5°C"], dung: 2, gt: "27 − 23 = 4.", cd: "Đọc biểu đồ" },
+      { q: "Giá trị của biểu thức 5/6 − 1/4 · 2/3 là:", a: ["7/18", "2/3", "1/2", "4/3"], dung: 1, gt: "Nhân trước: 1/4 · 2/3 = 1/6. Sau đó 5/6 − 1/6 = 4/6 = 2/3.", cd: "Thứ tự phép tính" },
+      { q: "Giá trị của √16 + √9 là:", a: ["5", "7", "25", "12,5"], dung: 1, gt: "√16 = 4, √9 = 3, tổng bằng 7. Không được gộp thành √25.", cd: "Căn bậc hai" },
+      { q: "Tìm x biết 2x + 1/2 = 3/2.", a: ["x = 1", "x = 2", "x = 1/4", "x = 1/2"], dung: 3, gt: "2x = 3/2 − 1/2 = 1, nên x = 1/2.", cd: "Tìm x" },
+    ]},
+    { thu: 5, mon: "toan", ten: "Toán · Ôn chương IV", cauHoi: [
+      { q: "Hai tam giác ABC và DEF có AB = DE, BC = EF, AC = DF. Chúng bằng nhau theo trường hợp:", a: ["c.g.c", "g.c.g", "c.c.c", "Cạnh huyền – góc nhọn"], dung: 2, gt: "Ba cặp cạnh tương ứng bằng nhau.", cd: "Trường hợp bằng nhau" },
+      { q: "Cho ΔABC = ΔDEF, AB = 5 cm, BC = 7 cm, chu vi tam giác ABC bằng 18 cm. Độ dài DF là:", a: ["5 cm", "6 cm", "7 cm", "18 cm"], dung: 1, gt: "AC = 18 − 5 − 7 = 6 cm; DF tương ứng với AC nên DF = 6 cm.", cd: "Đỉnh tương ứng" },
+      { q: "Tam giác ABC vuông tại A có góc B = 35°. Số đo góc C là:", a: ["35°", "145°", "65°", "55°"], dung: 3, gt: "Hai góc nhọn của tam giác vuông phụ nhau: 90° − 35° = 55°.", cd: "Tổng ba góc" },
+      { q: "Tam giác ABC cân tại A có góc A = 100°. Số đo góc B là:", a: ["80°", "100°", "40°", "50°"], dung: 2, gt: "(180° − 100°) : 2 = 40°.", cd: "Tính góc tam giác cân" },
+      { q: "Tam giác OAB có OA = OB, M là trung điểm của AB. Khi đó đường thẳng OM:", a: ["Song song với AB", "Trùng với AB", "Là đường trung trực của AB", "Không cắt AB"], dung: 2, gt: "O và M đều cách đều A và B nên cùng nằm trên đường trung trực của AB.", cd: "Đường trung trực" },
+      { q: "Hai tam giác ABC và ADC có cạnh AC chung, AB = AD. Để hai tam giác bằng nhau theo trường hợp c.g.c cần thêm điều kiện:", a: ["Góc BAC = góc DAC", "Góc ABC = góc ADC", "Góc ACB = góc ACD", "BC = DC"], dung: 0, gt: "Góc phải nằm giữa hai cặp cạnh đã biết (AB, AC và AD, AC), tức là góc ở đỉnh A.", cd: "Trường hợp bằng nhau" },
+      { q: "Hai tam giác có ba cặp góc tương ứng bằng nhau thì:", a: ["Chắc chắn bằng nhau", "Chưa chắc bằng nhau", "Là hai tam giác đều", "Là hai tam giác vuông"], dung: 1, gt: "Hai tam giác cùng hình dạng nhưng có thể khác kích thước; không có trường hợp bằng nhau g.g.g.", cd: "Trường hợp bằng nhau" },
+    ]},
+    { thu: 6, mon: "khtn", ten: "KHTN · Nam châm, từ trường", cauHoi: [
+      { q: "Vật nào sau đây bị nam châm hút?", a: ["Lon nhôm", "Đinh sắt", "Dây đồng", "Thước gỗ"], dung: 1, gt: "Sắt là vật liệu có từ tính; nhôm, đồng, gỗ không bị nam châm hút.", cd: "Vật liệu từ" },
+      { q: "Mỗi nam châm có mấy cực, gọi là gì?", a: ["Một cực: cực từ", "Hai cực: cực Bắc (N) và cực Nam (S)", "Hai cực: cực dương và cực âm", "Bốn cực: Đông, Tây, Nam, Bắc"], dung: 1, gt: "Cực Bắc kí hiệu N, cực Nam kí hiệu S.", cd: "Cực nam châm" },
+      { q: "Đưa cực Bắc của nam châm này lại gần cực Bắc của nam châm kia thì chúng:", a: ["Hút nhau", "Không tương tác", "Lúc hút lúc đẩy", "Đẩy nhau"], dung: 3, gt: "Hai cực cùng tên đẩy nhau, khác tên hút nhau.", cd: "Tương tác nam châm" },
+      { q: "Một kim nam châm đặt tự do trên mũi nhọn, khi đã đứng yên sẽ nằm theo hướng nào?", a: ["Bắc – Nam", "Đông – Tây", "Hướng bất kì", "Thẳng đứng"], dung: 0, gt: "Kim nam châm tự do luôn định hướng Bắc – Nam.", cd: "Cực nam châm" },
+      { q: "Từ trường tồn tại ở đâu?", a: ["Xung quanh nam châm và xung quanh dây dẫn có dòng điện", "Chỉ ở bên trong nam châm", "Xung quanh mọi vật bằng kim loại", "Chỉ ở hai cực Trái Đất"], dung: 0, gt: "Không gian quanh nam châm và quanh dây dẫn có dòng điện có từ trường.", cd: "Từ trường" },
+      { q: "Ở bên ngoài thanh nam châm, các đường sức từ có chiều:", a: ["Đi ra từ cực Bắc, đi vào cực Nam", "Đi ra từ cực Nam, đi vào cực Bắc", "Đi vòng tròn quanh thanh nam châm", "Không có chiều"], dung: 0, gt: "Quy ước chiều đường sức từ bên ngoài nam châm: ra Bắc, vào Nam.", cd: "Đường sức từ" },
+      { q: "Rắc mạt sắt lên tấm nhựa đặt trên thanh nam châm rồi gõ nhẹ. Mạt sắt xếp dày nhất ở:", a: ["Chính giữa thanh nam châm", "Mép tấm nhựa", "Đều khắp mọi nơi", "Hai đầu cực của nam châm"], dung: 3, gt: "Nơi mạt sắt dày là nơi từ trường mạnh; từ trường mạnh nhất ở hai cực.", cd: "Từ phổ" },
+    ]},
+  ],
+  docTruoc: [
+    { mon: "Toán", tieuDe: "Tuần sau: ôn tập cuối kì I", noiDung: "Tuần sau mỗi lượt Toán trên trang là một đề ngắn tổng hợp. Trước khi làm, Kim xem lại trang công thức đã chép ở tuần 15 và sơ đồ chương IV ở tuần 14. Sau mỗi lượt, chép câu sai vào vở và làm lại vào hôm sau." },
+    { mon: "KHTN", tieuDe: "Tuần sau: Bài 19 (tiếp) từ trường Trái Đất, la bàn · Bài 20 Nam châm điện", noiDung: "Trái Đất giống một nam châm khổng lồ nên kim la bàn luôn chỉ hướng Bắc – Nam. Nam châm điện gồm cuộn dây quấn quanh lõi sắt non, chỉ có từ tính khi có dòng điện chạy qua. Đề cuối kì KHTN gồm cả phần Hoá đầu năm (nguyên tử, bảng tuần hoàn, hoá trị), nên tuần này mỗi tối ôn lại một bài Hoá." },
+    { mon: "Tiếng Anh", tieuDe: "Tuần sau: ôn Unit 1–6 — từ vựng cần thuộc", noiDung: "Unit 1: collect, make models, build dollhouses, garden. Unit 2: sunburn, acne, healthy, fit, soft drink. Unit 3: donate, volunteer, pick up litter, plant trees, homeless. Mỗi tối chọn một Unit, viết lại từ vựng không nhìn vở rồi đặt 3 câu." },
+  ],
+};
