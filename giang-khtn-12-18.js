@@ -409,7 +409,8 @@
 
   /* ===== Chủ nhật 20/12 · Bài 18 Nam châm, Bài 19 Từ trường ===== */
   window.KIM_GIANG["on-khtn-1220"] = {
-    mon: "khtn", ngay: "2026-12-20",
+    /* 20/12: dời từ 20/12 sang 24/12 để Kim tập trung ôn thi KHTN ngày 22/12 (xem giang-khtn-on-thi-hk1.js) */
+    mon: "khtn", ngay: "2026-12-24",
     tieuDe: "Mẹ giảng KHTN · Nam châm hút đinh sắt từ xa bằng cách nào khi chưa hề chạm vào",
     sgk: "KHTN 7, Bài 18 Nam châm, Bài 19 Từ trường (khoảng tr. 86–92)",
     motCau: "Nam châm tác dụng lên đinh sắt mà không cần chạm, vì quanh nam châm có một vùng không gian đặc biệt gọi là từ trường. Từ trường không nhìn thấy được; người ta rắc mạt sắt để 'chụp ảnh' nó và vẽ đường sức từ để mô tả nó.",
